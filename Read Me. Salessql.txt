@@ -1,0 +1,68 @@
+# SQL Sales Performance & Dashboard Analysis
+
+## Project Overview
+This project focuses on analyzing retail sales performance using MySQL. It involves designing a relational database, storing sales-related information, and writing SQL queries to generate meaningful business insights.
+
+The project simulates the work of a Junior Data Analyst in a retail company.
+
+## Objectives
+- Analyze overall sales performance.
+- Identify top-performing products and customers.
+- Evaluate category-wise and regional sales.
+- Analyze monthly sales trends.
+- Calculate revenue, profit, and other key performance indicators (KPIs).
+- Generate dashboard-ready results using SQL queries.
+
+## Tools & Technologies
+- MySQL
+- MySQL Workbench
+- SQL
+
+## Database Design
+
+The project consists of four relational tables:
+
+1. Customers
+2. Products
+3. Orders
+4. Order_Details
+
+Primary keys and foreign keys are used to establish relationships between tables.
+
+## Key Analysis Performed
+
+- Sales Performance Analysis
+- Product Analysis
+- Category Analysis
+- Regional Analysis
+- Customer Analysis
+- Monthly Sales Analysis
+- Payment Method Analysis
+- Order Status Analysis
+- Profit Analysis
+
+## Key Performance Indicators (KPIs)
+
+- Total Revenue
+- Total Orders
+- Total Quantity Sold
+- Total Profit
+- Average Order Value
+- Profit Margin
+
+## Dashboard Queries
+
+SQL queries were developed to generate dashboard-ready datasets for:
+- Monthly Sales Performance
+- Category Performance
+- Regional Performance
+- Product Performance
+- Customer Performance
+- Payment Method Analysis
+- Order Status Analysis
+
+## Project Outcome
+
+This project demonstrates practical SQL skills, relational database design, data analysis, business metric calculations, and the ability to translate business requirements into SQL queries.
+
+**Note:** This is a SQL-only project. No external visualization tools were used.
